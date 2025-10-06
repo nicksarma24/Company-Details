@@ -1,0 +1,72 @@
+[
+  {
+    "id": "c1",
+    "name": "Acme Corp",
+    "location": "New York, USA",
+    "industry": "Manufacturing",
+    "description": "Leading manufacturer of high-performance widgets."
+  },
+  {
+    "id": "c2",
+    "name": "BlueSky Solutions",
+    "location": "San Francisco, USA",
+    "industry": "Software",
+    "description": "Cloud-native SaaS for logistics and fleet management."
+  },
+  {
+    "id": "c3",
+    "name": "GreenFields",
+    "location": "Berlin, Germany",
+    "industry": "Agriculture",
+    "description": "Sustainable farming and agri-tech innovations."
+  },
+  {
+    "id": "c4",
+    "name": "FinEdge",
+    "location": "London, UK",
+    "industry": "Financial Services",
+    "description": "Fintech startup offering embedded payments APIs."
+  },
+  {
+    "id": "c5",
+    "name": "HealthWave",
+    "location": "Sydney, Australia",
+    "industry": "Healthcare",
+    "description": "Telehealth and patient engagement platform."
+  },
+  {
+    "id": "c6",
+    "name": "Nova Mobility",
+    "location": "Toronto, Canada",
+    "industry": "Transportation",
+    "description": "Electric vehicle startup focused on smart urban mobility solutions."
+  },
+  {
+    "id": "c7",
+    "name": "EduSphere",
+    "location": "Bangalore, India",
+    "industry": "EdTech",
+    "description": "AI-driven personalized learning and upskilling platform."
+  },
+  {
+    "id": "c8",
+    "name": "AeroNext",
+    "location": "Tokyo, Japan",
+    "industry": "Aerospace",
+    "description": "Innovating drone technology for commercial and defense applications."
+  },
+  {
+    "id": "c9",
+    "name": "EcoEnergy",
+    "location": "Stockholm, Sweden",
+    "industry": "Renewable Energy",
+    "description": "Solar and wind energy solutions driving sustainable power grids."
+  },
+  {
+    "id": "c10",
+    "name": "ShopLink",
+    "location": "Dubai, UAE",
+    "industry": "E-commerce",
+    "description": "Cross-border online marketplace for global brands."
+  }
+]
